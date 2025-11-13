@@ -1,0 +1,75 @@
+/* -----------------------------------
+      THEME — COLORS & VARIABLES
+----------------------------------- */
+
+:root {
+  /* PRIMARY BRAND COLORS */
+  --qb-primary: #ff3e3e;
+  --qb-primary-dark: #e62929;
+  --qb-primary-light: #ffbebe;
+
+  /* SECONDARY */
+  --qb-secondary: #ff7373;
+  --qb-secondary-light: #ffe0e0;
+
+  /* TEXT */
+  --qb-text-dark: #222;
+  --qb-text-medium: #555;
+  --qb-text-light: #777;
+
+  /* BACKGROUNDS */
+  --qb-bg: #ffffff;
+  --qb-bg-light: #fff7f7;
+
+  /* BORDERS */
+  --qb-border-light: #f5cccc;
+  --qb-border-medium: #f3b6b6;
+
+  /* SHADOWS */
+  --qb-shadow-soft: 0 4px 12px rgba(255, 80, 80, 0.18);
+  --qb-shadow-medium: 0 6px 18px rgba(255, 80, 80, 0.22);
+  --qb-shadow-strong: 0 10px 26px rgba(255, 60, 60, 0.28);
+
+  /* RADII */
+  --qb-radius-sm: 6px;
+  --qb-radius-md: 10px;
+  --qb-radius-lg: 16px;
+
+  /* SPACING */
+  --qb-space-xs: 6px;
+  --qb-space-sm: 10px;
+  --qb-space-md: 16px;
+  --qb-space-lg: 24px;
+  --qb-space-xl: 32px;
+
+  /* GRADIENTS */
+  --qb-grad-primary: linear-gradient(to right, #ff4d4d, #ff2b2b);
+  --qb-grad-secondary: linear-gradient(to right, #ff7373, #ff3e3e);
+
+  /* PAGE BACKGROUND GRADIENT */
+  --qb-bg-gradient: linear-gradient(to bottom right, #fff4f4, #ffffff);
+}
+
+/* -----------------------------------
+      DARK MODE SUPPORT (Optional)
+----------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --qb-bg: #1b1b1b;
+    --qb-bg-light: #2a2a2a;
+
+    --qb-text-dark: #f5f5f5;
+    --qb-text-medium: #d8d8d8;
+    --qb-text-light: #a8a8a8;
+
+    --qb-border-light: #3a3a3a;
+    --qb-border-medium: #444;
+
+    --qb-shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.35);
+    --qb-shadow-medium: 0 6px 18px rgba(0, 0, 0, 0.45);
+
+    --qb-grad-primary: linear-gradient(to right, #ff5555, #ff2a2a);
+    --qb-bg-gradient: linear-gradient(to bottom right, #262626, #1b1b1b);
+  }
+}

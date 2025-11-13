@@ -1,0 +1,361 @@
+/* -----------------------------------
+    COMPONENTS — PREMIUM FINAL VERSION
+-------------------------------------- */
+
+/* -----------------------------------
+   RESTAURANT CARD
+----------------------------------- */
+
+.qb-restaurant-card {
+  display: block;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #f5d2d2;
+  box-shadow: 0 6px 18px rgba(255, 100, 100, 0.15);
+  transition: 0.3s ease;
+}
+
+.qb-restaurant-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(255, 75, 75, 0.22);
+}
+
+.qb-restaurant-image img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+}
+
+.qb-restaurant-info {
+  padding: 14px;
+}
+
+.qb-restaurant-info h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.qb-restaurant-cuisines {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.qb-restaurant-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.qb-restaurant-offer {
+  background: #ffe2e2;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #e63939;
+  font-weight: 700;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+
+/* -----------------------------------
+   MENU ITEMS (NO IMAGE MODE)
+----------------------------------- */
+
+.qb-menu-item {
+  background: #ffffff;
+  padding: 16px;
+  border: 1px solid #f5cccc;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  transition: 0.25s ease;
+  box-shadow: 0 5px 14px rgba(255, 90, 90, 0.15);
+}
+
+.qb-menu-item:hover {
+  transform: translateY(-3px);
+  background: #fff8f8;
+  box-shadow: 0 6px 16px rgba(255, 75, 75, 0.22);
+}
+
+.qb-menu-details {
+  flex: 1;
+}
+
+.qb-menu-details h4 {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.qb-menu-desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.qb-menu-price {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.qb-add-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: linear-gradient(to right, #ff5252, #ff2222);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 4px 10px rgba(255, 80, 80, 0.28);
+}
+
+.qb-add-btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* -----------------------------------
+   CATEGORY SECTION
+----------------------------------- */
+
+.qb-category-section {
+  margin-bottom: 38px;
+}
+
+.qb-category-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+/* -----------------------------------
+   RESTAURANT INFO HEADER
+----------------------------------- */
+
+.qb-restinfo {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  border: 1px solid #f5cccc;
+  box-shadow: 0 6px 18px rgba(255, 90, 90, 0.15);
+}
+
+.qb-restinfo h2 {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.qb-restinfo p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.qb-restinfo-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  margin-top: 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+
+/* -----------------------------------
+   CART DRAWER
+----------------------------------- */
+
+.qb-cart-drawer {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 350px;
+  height: 100%;
+  background: white;
+  border-left: 1px solid #f5c0c0;
+  transition: 0.35s ease;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -5px 0px 20px rgba(255, 60, 60, 0.25);
+  border-radius: 12px 0 0 12px;
+}
+
+.qb-cart-drawer.open {
+  right: 0;
+}
+
+.qb-cart-header {
+  padding: 18px;
+  border-bottom: 1px solid #f5c0c0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 800;
+}
+
+.qb-cart-content {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.qb-cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #f6bcbc;
+}
+
+.qb-qty-btn {
+  background: #ffe2e2;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.qb-qty-value {
+  margin: 0 8px;
+  font-weight: 600;
+}
+
+.qb-cart-remove {
+  color: #ff2b2b;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.qb-cart-summary {
+  padding: 18px;
+  border-top: 1px solid #f6bcbc;
+  background: #fff7f7;
+  border-radius: 0 0 12px 12px;
+}
+
+.qb-summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.qb-summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 900;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+/* -----------------------------------
+   GROUP ORDER PAGE
+----------------------------------- */
+
+.qb-group-order-panel {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #f5cccc;
+  box-shadow: 0 6px 18px rgba(255, 80, 80, 0.18);
+}
+
+.qb-participant-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.qb-participant-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ff4d4d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.qb-host-tag {
+  background: #ffe0e0;
+  padding: 3px 7px;
+  font-size: 11px;
+  border-radius: 6px;
+  color: #ff2b2b;
+}
+
+.qb-invite-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.qb-invite-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #f0baba;
+}
+
+.qb-copy-btn {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.qb-header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.qb-auth-links a {
+  margin-left: 10px;
+  font-weight: 600;
+  color: #ff3b3b;
+}
+
+.qb-auth-logged {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.qb-profile-icon {
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.qb-logout-btn {
+  background: transparent;
+  border: none;
+  color: #ff3b3b;
+  font-weight: 600;
+  cursor: pointer;
+}

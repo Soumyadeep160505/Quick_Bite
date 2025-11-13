@@ -1,0 +1,95 @@
+/* -----------------------------------
+      ANIMATIONS — GLOBAL UTILITIES
+----------------------------------- */
+
+/* Fade up */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade down */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Pop animation (for navbar icons, buttons, etc.) */
+@keyframes pop {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Slide drawer (cart) */
+@keyframes drawerSlide {
+  from {
+    transform: translateX(350px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Smooth appearance for cards, grids, menu items */
+.anim-fadeUp {
+  animation: fadeUp 0.4s ease forwards;
+  opacity: 0;
+}
+
+.anim-fadeIn {
+  animation: fadeIn 0.4s ease forwards;
+  opacity: 0;
+}
+
+.anim-pop {
+  animation: pop 0.3s ease forwards;
+}
+
+/* Stagger utility (for lists/grids) */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.1s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.2s; }
+.stagger-5 { animation-delay: 0.25s; }
+
+/* Cart drawer open animation */
+.qb-cart-drawer.open {
+  animation: drawerSlide 0.35s ease forwards;
+}
+
+/* Hover lift reusable class */
+.hover-lift {
+  transition: 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
